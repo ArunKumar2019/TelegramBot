@@ -615,3 +615,37 @@ Market data may be delayed, incomplete or unavailable depending on the selected 
 **Initial Indices:** NIFTY 50 and BANKNIFTY  
 **Interface:** Telegram  
 **Architecture:** Asynchronous Python
+## Phase 2 Telegram setup with simulated market data
+
+Use a dedicated bot. Stop any running instance before setup. Keep the existing
+database settings in `indian-index-options-oi-alert/.env` and add these lines.
+Replace the placeholder with the token from @BotFather in Telegram.
+
+```dotenv
+TELEGRAM_ENABLED=false
+TELEGRAM_BOT_TOKEN=replace_with_your_token
+TELEGRAM_CHAT_ID=
+```
+
+From the repository root in PowerShell, run the local setup helper.
+
+```powershell
+Set-Location .\indian-index-options-oi-alert
+..\.venv\Scripts\python.exe -m app.bot.chat_id
+```
+
+Open the named bot in a private chat, tap Start and send the random code
+shown in your terminal. Copy the printed chat ID into the existing
+`TELEGRAM_CHAT_ID` line. The helper only reads pending updates and never
+authorizes a chat automatically. Set `TELEGRAM_ENABLED=true` and start the app.
+
+```powershell
+..\.venv\Scripts\python.exe -m app.main
+```
+
+The scheduler immediately evaluates three demo rules against mock data.
+Expect alerts labelled `[MOCK MARKET DATA]`. Send `/start` for the introduction
+and `/status` for the polling interval and latest saved snapshot times in IST.
+Only the configured private chat can use these commands. Cooldowns are held
+in memory and reset on restart. Set `TELEGRAM_ENABLED=false` and restart to
+return to console delivery. No live broker feed is connected.

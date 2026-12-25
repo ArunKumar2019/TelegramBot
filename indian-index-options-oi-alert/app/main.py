@@ -1,13 +1,16 @@
 import asyncio
 import logging
 
+from aiogram import Bot
+
+from app.bot.commands import run_with_telegram
 from app.market.mock_provider import MockMarketDataProvider
 from app.market.scheduler import MarketScheduler
 from app.settings import load_settings
 from app.storage.snapshots import SnapshotStore
 from app.alerts.engine import AlertEngine
 from app.alerts.rules import AlertRule, Metric, Operator
-from app.bot.sender import MockAlertSender
+from app.bot.sender import MockAlertSender, TelegramAlertSender
 from app.market.models import OptionSide
 
 
@@ -27,9 +30,6 @@ async def run_bot() -> None:
         password=settings.db_password,
         database=settings.db_name,
     )
-    sender = MockAlertSender()
-    alert_engine = AlertEngine(sender=sender, chat_id=0)
-
     demo_rules = [
         AlertRule(
             rule_id="nifty-pcr-high",
@@ -60,6 +60,9 @@ async def run_bot() -> None:
 
     try:
         await store.initialize()
+        bot = Bot(settings.telegram_token) if settings.telegram_enabled else None
+        sender = TelegramAlertSender(bot) if bot else MockAlertSender()
+        alert_engine = AlertEngine(sender=sender, chat_id=settings.telegram_chat_id)
         scheduler = MarketScheduler(
             provider=provider,
             store=store,
@@ -67,7 +70,11 @@ async def run_bot() -> None:
             alert_engine=alert_engine,
             alert_rules=demo_rules,
         )
-        await scheduler.run_forever()
+        if bot:
+            async with bot.context(auto_close=True):
+                await run_with_telegram(bot, settings.telegram_chat_id, scheduler)
+        else:
+            await scheduler.run_forever()
     finally:
         await store.close()
 

@@ -3,7 +3,7 @@ from typing import Dict, Iterable, Optional
 from zoneinfo import ZoneInfo
 
 from app.alerts.rules import AlertRule, Metric, Operator
-from app.bot.sender import AlertSender
+from app.bot.sender import AlertSender, DeliveryError
 from app.market.models import MarketSnapshot
 
 IST = ZoneInfo("Asia/Kolkata")
@@ -37,10 +37,14 @@ class AlertEngine:
             ):
                 continue
 
-            await self.sender.send_message(
-                self.chat_id,
-                self._format_message(rule, value, snapshot),
-            )
+            try:
+                await self.sender.send_message(
+                    self.chat_id,
+                    self._format_message(rule, value, snapshot),
+                )
+            except DeliveryError:
+                # Leave the rule eligible and keep processing other alerts.
+                continue
             self.last_fired[rule.rule_id] = now
 
     @staticmethod

@@ -18,11 +18,6 @@
         "path": "E:/TelegramBot/Github-repo/.gitignore",
         "algorithm": "SHA-256",
         "value": "036090a56028b4c2609f871815fba1515c8ce9e4b6748d335422779dbc53e908"
-      },
-      {
-        "path": "E:/TelegramBot/Github-repo/indian-index-options-oi-alert/app/alerts/engine.py",
-        "algorithm": "SHA-256",
-        "value": "ddc3a98d2115766e8e3cfffc2b703cd8717136a86117e12aca5d6231c1937581"
       }
     ]
   }
@@ -31,18 +26,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="04e93d52-93f8-4041-88a0-047c0386beef" name="Changes" comment="project details updated in README.md">
-      <change afterPath="$PROJECT_DIR$/Phase 1 report" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/.env" beforeDir="false" />
+    <list default="true" id="04e93d52-93f8-4041-88a0-047c0386beef" name="Changes" comment="Phase 1 report for the Indian Index Options OI Alert Bot">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/.env.example" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/.env.example" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/alerts/engine.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/alerts/engine.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/alerts/rules.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/alerts/rules.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/bot/commands.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/bot/commands.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/bot/sender.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/bot/sender.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/main.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/market/mock_provider.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/market/mock_provider.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/market/scheduler.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/market/scheduler.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/storage/snapshots.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/storage/snapshots.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/requirements.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/tests/test_alerts.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/tests/test_alerts.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/tests/test_rolling_oi.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/tests/test_rolling_oi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/settings.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -91,23 +84,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000338619582743" />
-      <entry key="MS500" value="1.147079402036647" />
-      <entry key="S2" value="2.21198812480009" />
-      <entry key="S5" value="3.058904472801859" />
-      <entry key="S10" value="3.479644653250086" />
-      <entry key="S30" value="3.8216707294061503" />
-      <entry key="S60" value="4.231868648029105" />
-      <entry key="M2" value="6.0890062656797745" />
-      <entry key="M5" value="10.580350088100491" />
-      <entry key="M10" value="13.602309761821733" />
-      <entry key="M15" value="14.889087286748532" />
-      <entry key="M30" value="16.347344995087102" />
-      <entry key="H1" value="17.147825380048737" />
-      <entry key="H2" value="17.567246693530045" />
-      <entry key="H4" value="17.781930614281595" />
-      <entry key="D1" value="17.96341774041151" />
-      <entry key="W1" value="17.994768120267278" />
+      <entry key="MS100" value="1.0000375605706826" />
+      <entry key="MS500" value="1.1882878244888708" />
+      <entry key="S2" value="3.13497898981616" />
+      <entry key="S5" value="5.779564469537093" />
+      <entry key="S10" value="8.17493510051499" />
+      <entry key="S30" value="15.028587958552588" />
+      <entry key="S60" value="22.093120352031956" />
+      <entry key="M2" value="30.107968971179087" />
+      <entry key="M5" value="41.28776911500369" />
+      <entry key="M10" value="50.66389365796587" />
+      <entry key="M15" value="56.04618251681148" />
+      <entry key="M30" value="63.701600956493245" />
+      <entry key="H1" value="69.35032901924089" />
+      <entry key="H2" value="76.28313183299593" />
+      <entry key="H4" value="86.12331109404008" />
+      <entry key="D1" value="105.01360137493074" />
+      <entry key="W1" value="110.08320251096897" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -129,23 +122,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.864566506228047" />
-      <entry key="MS500" value="1.1141476878237815" />
-      <entry key="S2" value="2.195828827525463" />
-      <entry key="S5" value="3.049921950847872" />
-      <entry key="S10" value="3.4745273825888496" />
-      <entry key="S30" value="3.819793394408628" />
-      <entry key="S60" value="4.230784868808378" />
-      <entry key="M2" value="6.088104740396668" />
-      <entry key="M5" value="10.579635195989692" />
-      <entry key="M10" value="13.601832312277644" />
-      <entry key="M15" value="14.888734842309354" />
-      <entry key="M30" value="16.347149402403932" />
-      <entry key="H1" value="17.147722262553394" />
-      <entry key="H2" value="17.5671937401321" />
-      <entry key="H4" value="17.781903780573582" />
-      <entry key="D1" value="17.96341321781939" />
-      <entry key="W1" value="17.994767472941152" />
+      <entry key="MS100" value="0.9395582804418857" />
+      <entry key="MS500" value="1.1736765827547753" />
+      <entry key="S2" value="3.125577825525044" />
+      <entry key="S5" value="5.772735309889035" />
+      <entry key="S10" value="8.170054300209943" />
+      <entry key="S30" value="15.025441298162168" />
+      <entry key="S60" value="22.09074354663186" />
+      <entry key="M2" value="30.106308058919506" />
+      <entry key="M5" value="41.286790853419795" />
+      <entry key="M10" value="50.6632496225659" />
+      <entry key="M15" value="56.04569202379052" />
+      <entry key="M30" value="63.70131210417613" />
+      <entry key="H1" value="69.3501675658207" />
+      <entry key="H2" value="76.28303756487699" />
+      <entry key="H4" value="86.12325300970971" />
+      <entry key="D1" value="105.0135880261272" />
+      <entry key="W1" value="110.08320046128983" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -270,7 +263,15 @@
       <option name="project" value="LOCAL" />
       <updated>1793451981468</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Phase 1 report for the Indian Index Options OI Alert Bot">
+      <option name="closed" value="true" />
+      <created>1798178099600</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1798178099600</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -290,14 +291,15 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Added logic to retrieve the market details using by mocked data" />
     <MESSAGE value="project details updated in README.md" />
-    <option name="LAST_COMMIT_MESSAGE" value="project details updated in README.md" />
+    <MESSAGE value="Phase 1 report for the Indian Index Options OI Alert Bot" />
+    <option name="LAST_COMMIT_MESSAGE" value="Phase 1 report for the Indian Index Options OI Alert Bot" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/indian-index-options-oi-alert/app/main.py</url>
-          <line>22</line>
+          <line>25</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
       </breakpoints>

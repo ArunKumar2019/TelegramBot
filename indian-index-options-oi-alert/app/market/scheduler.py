@@ -1,6 +1,7 @@
 import asyncio
 import logging
 import time
+from datetime import datetime
 
 from app.market.models import OptionSide
 from app.market.provider import MarketDataProvider
@@ -26,6 +27,7 @@ class MarketScheduler:
         self.interval_seconds = interval_minutes * 60
         self.alert_engine = alert_engine
         self.alert_rules = alert_rules
+        self.last_saved: dict[str, datetime] = {}
 
     async def run_forever(self) -> None:
         while True:
@@ -43,6 +45,7 @@ class MarketScheduler:
                         expiries[0],
                     )
                     await self.store.save(snapshot)
+                    self.last_saved[index.code] = snapshot.timestamp
                     await self.alert_engine.evaluate(snapshot, self.alert_rules)
 
                     logger.info(
