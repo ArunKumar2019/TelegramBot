@@ -1,7 +1,8 @@
 aiohttp
 aiogram
 PyYAML
-aiosql
+aiomysql
+tzdata
 python-dotenv
 cryptography
 pytest

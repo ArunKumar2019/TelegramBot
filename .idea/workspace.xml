@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AgentSessionsTreeProjectOrder"><![CDATA[{}]]></component>
+  <component name="AirCodeReview"><![CDATA[{
+  "review": {
+    "session": {
+      "workspaceId": {
+        "value": "E:/TelegramBot/Github-repo"
+      },
+      "localSessionIdentity": {
+        "projectDirectory": "E:/TelegramBot/Github-repo",
+        "localSessionId": "local:b012f3e9-da8b-4d5f-9a1d-f887fd938e9e"
+      }
+    },
+    "agentId": "codex",
+    "fileReads": [
+      {
+        "path": "E:/TelegramBot/Github-repo/.gitignore",
+        "algorithm": "SHA-256",
+        "value": "036090a56028b4c2609f871815fba1515c8ce9e4b6748d335422779dbc53e908"
+      },
+      {
+        "path": "E:/TelegramBot/Github-repo/indian-index-options-oi-alert/app/alerts/engine.py",
+        "algorithm": "SHA-256",
+        "value": "ddc3a98d2115766e8e3cfffc2b703cd8717136a86117e12aca5d6231c1937581"
+      }
+    ]
+  }
+}]]></component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="04e93d52-93f8-4041-88a0-047c0386beef" name="Changes" comment="project details updated in README.md">
+      <change afterPath="$PROJECT_DIR$/Phase 1 report" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/.env" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/alerts/engine.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/alerts/engine.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/alerts/rules.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/alerts/rules.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/market/mock_provider.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/market/mock_provider.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/market/scheduler.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/market/scheduler.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/app/storage/snapshots.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/app/storage/snapshots.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/tests/test_alerts.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/tests/test_alerts.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/indian-index-options-oi-alert/tests/test_rolling_oi.py" beforeDir="false" afterPath="$PROJECT_DIR$/indian-index-options-oi-alert/tests/test_rolling_oi.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager">
+    <option name="groupingKeys">
+      <option value="directory" />
+      <option value="repository" />
+    </option>
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_E:/TelegramBot/Github-repo" value="3LSe3rGjD1IR9DdPuRUchqfOHSr" />
+    </persistenceIdMap>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ArunKumar2019&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ArunKumar2019/TelegramBot.git&quot;,
+    &quot;accountId&quot;: &quot;e82b31fe-3acd-46e0-b316-bce5b4536490&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$APPLICATION_HOME_DIR$/plugins/python-ce/helpers/typeshed/stdlib/@tests/test_cases/asyncio/check_getaddrinfo.py" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000338619582743" />
+      <entry key="MS500" value="1.147079402036647" />
+      <entry key="S2" value="2.21198812480009" />
+      <entry key="S5" value="3.058904472801859" />
+      <entry key="S10" value="3.479644653250086" />
+      <entry key="S30" value="3.8216707294061503" />
+      <entry key="S60" value="4.231868648029105" />
+      <entry key="M2" value="6.0890062656797745" />
+      <entry key="M5" value="10.580350088100491" />
+      <entry key="M10" value="13.602309761821733" />
+      <entry key="M15" value="14.889087286748532" />
+      <entry key="M30" value="16.347344995087102" />
+      <entry key="H1" value="17.147825380048737" />
+      <entry key="H2" value="17.567246693530045" />
+      <entry key="H4" value="17.781930614281595" />
+      <entry key="D1" value="17.96341774041151" />
+      <entry key="W1" value="17.994768120267278" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.864566506228047" />
+      <entry key="MS500" value="1.1141476878237815" />
+      <entry key="S2" value="2.195828827525463" />
+      <entry key="S5" value="3.049921950847872" />
+      <entry key="S10" value="3.4745273825888496" />
+      <entry key="S30" value="3.819793394408628" />
+      <entry key="S60" value="4.230784868808378" />
+      <entry key="M2" value="6.088104740396668" />
+      <entry key="M5" value="10.579635195989692" />
+      <entry key="M10" value="13.601832312277644" />
+      <entry key="M15" value="14.888734842309354" />
+      <entry key="M30" value="16.347149402403932" />
+      <entry key="H1" value="17.147722262553394" />
+      <entry key="H2" value="17.5671937401321" />
+      <entry key="H4" value="17.781903780573582" />
+      <entry key="D1" value="17.96341321781939" />
+      <entry key="W1" value="17.994767472941152" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3LB6VgcuLB5aB2oE8HzWkJnLBgn" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="ensembleEnabled" value="true" />
+        <option name="ensembleTierId" value="balance" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="ensemble" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "E:/TelegramBot/Github-repo/indian-index-options-oi-alert",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\TelegramBot\Github-repo\indian-index-options-oi-alert" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\TelegramBot\Github-repo\indian-index-options-oi-alert\app" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Github-repo" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/indian-index-options-oi-alert/app" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/indian-index-options-oi-alert/app/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="04e93d52-93f8-4041-88a0-047c0386beef" name="Changes" comment="" />
+      <created>1792915138421</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1792915138421</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Added logic to retrieve the market details using by mocked data">
+      <option name="closed" value="true" />
+      <created>1792923161818</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1792923161818</updated>
+    </task>
+    <task id="LOCAL-00002" summary="project details updated in README.md">
+      <option name="closed" value="true" />
+      <created>1793451981468</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1793451981468</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Added logic to retrieve the market details using by mocked data" />
+    <MESSAGE value="project details updated in README.md" />
+    <option name="LAST_COMMIT_MESSAGE" value="project details updated in README.md" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/indian-index-options-oi-alert/app/main.py</url>
+          <line>22</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

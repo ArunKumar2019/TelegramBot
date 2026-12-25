@@ -28,20 +28,21 @@ class SnapshotStore:
         }
         self.pool: aiomysql.Pool | None = None
 
-    async def initialize(self) -> None:
+    async def initialize(self, *, temporary: bool = False) -> None:
         if not self.connection_settings["password"]:
             raise ValueError("Set DB_PASSWORD in your local .env file.")
 
         self.pool = await aiomysql.create_pool(
             **self.connection_settings,
             minsize=1,
-            maxsize=5,
+            maxsize=1 if temporary else 5,
         )
 
         async with self.pool.acquire() as conn:
             async with conn.cursor() as cursor:
-                await cursor.execute("""
-                    CREATE TABLE IF NOT EXISTS option_snapshots (
+                table_type = "TEMPORARY TABLE" if temporary else "TABLE IF NOT EXISTS"
+                await cursor.execute(f"""
+                    CREATE {table_type} option_snapshots (
                         index_code VARCHAR(20) NOT NULL,
                         expiry DATE NOT NULL,
                         strike INT NOT NULL,

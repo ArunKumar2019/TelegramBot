@@ -44,7 +44,7 @@ class MockMarketDataProvider:
         spot = 25_000.0 if index.code == "NIFTY" else 52_000.0
         spot += self._call_count * 2
         atm = round(spot / index.strike_step) * index.strike_step
-
+        oi_change = self._call_count * 1_000
         options: list[OptionQuote] = []
 
         for offset in range(-5, 6):
@@ -56,9 +56,11 @@ class MockMarketDataProvider:
                     OptionQuote(
                         strike=strike,
                         side=side,
-                        open_interest=1_000_000 + offset * 10_000
-                        if side == OptionSide.CE
-                        else 1_100_000 - offset * 8_000,
+                        open_interest=(
+                            1_000_000 + offset * 10_000 + oi_change
+                            if side == OptionSide.CE
+                            else 1_100_000 - offset * 8_000 + oi_change
+                        ),
                         previous_close_oi=980_000,
                         last_price=max(10.0, 220.0 - distance * 0.8),
                         volume=75_000 + self._call_count * 100,

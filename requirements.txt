@@ -1,0 +1,9 @@
+aiohttp
+aiogram
+PyYAML
+aiomysql
+tzdata
+python-dotenv
+cryptography
+pytest
+pytest-asyncio
